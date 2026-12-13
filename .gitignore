@@ -1,0 +1,8 @@
+dist/
+build/
+__pycache__/
+.ruff_cache/
+*.spec
+.env
+*.dpapi
+*.bin

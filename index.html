@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>纸译 · 学术论文翻译</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23126551'/%3E%3Cpath fill='white' d='M9 11L22 15V39L9 35ZM26 15L39 11V35L26 39Z'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box} :root{--green:#12624e;--ink:#182f29;--muted:#697972;--line:#dce4df;--tint:#eef5f0;color:var(--ink);background:#f5f7f4;font:14px/1.6 "Segoe UI","Microsoft YaHei UI",sans-serif}
+body{margin:0}button,input,textarea,select{font:inherit;color:inherit}button,a,select,summary{cursor:pointer}button{border:0;background:none;padding:0}button:disabled{opacity:.5;cursor:default}a,.link{color:var(--green);text-decoration:none;font-size:13px;font-weight:500}a:hover,.link:hover{text-decoration:underline}
+header{background:white;border-bottom:1px solid var(--line)}nav,main{margin:auto;max-width:1140px;padding:0 36px}nav{height:76px;display:flex;align-items:center;gap:12px}
+.logo{display:grid;place-items:center;width:39px;height:39px;background:var(--green);border-radius:11px}
+.brand{font:bold 23px 'SimSun',serif;letter-spacing:1px}.eng{font:16px Georgia;color:var(--green);padding-left:5px;letter-spacing:0}
+.spacer{flex:1}.status{font-size:13px;color:var(--muted);display:flex;gap:9px;align-items:center}.dot{width:7px;height:7px;background:#28996e;border-radius:50%;box-shadow:0 0 0 4px #e5f6ed}
+.quit{border-left:1px solid var(--line);margin-left:10px;padding-left:22px;color:var(--muted);font-size:13px}
+.heading{margin:44px 0 27px}h1{font-size:32px;letter-spacing:1px;line-height:1.35;margin:0 0 9px;font-weight:650}
+p{margin:0} .note,.heading p{color:var(--muted)}.note{font-size:12px;line-height:1.8}
+.grid{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(310px,1fr);gap:22px;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:19px;box-shadow:0 5px 20px #1b513706;padding:27px}
+h2{display:flex;gap:11px;align-items:center;font-size:17px;line-height:1.4;margin:0 0 23px;font-weight:640}
+h2 svg{width:20px;height:20px;color:var(--green)}.hint{font-weight:400;font-size:12px;color:var(--muted)}
+.drop{display:flex;width:100%;min-height:313px;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(140deg,#f7fbf8,#f0f7f3);border:1.5px dashed #99bcae;border-radius:13px;transition:.2s}
+.drop:hover,.drop.over{background:#e5f4eb;border-color:#148062}.drop strong{font-size:17px;line-height:2;font-weight:580}.drop .note{font-size:13px}.pick,.primary,.secondary{display:flex;align-items:center;justify-content:center;border-radius:9px;font-weight:560;gap:9px}
+.pick{margin:22px 0 8px;background:white;border:1px solid #cbded5;height:40px;padding:0 21px;color:var(--green);box-shadow:0 2px 4px #194f3610}
+.flow{display:flex;align-items:center;justify-content:space-between;padding:23px 5px 2px;gap:12px;font-size:13px;color:#40574e}
+.flow b{font-size:14px;font-weight:540}.arr{color:#8f9e98}.file{display:flex;gap:19px;min-height:194px;align-items:center;background:#f6f8f6;border-radius:12px;padding:19px}
+.file img{width:28%;max-height:197px;object-fit:contain;border:1px solid var(--line);border-radius:4px;background:white;box-shadow:0 4px 10px #153e2e14}.meta{min-width:0;overflow-wrap:anywhere}.meta strong{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;line-height:1.45}
+.meta p{margin:10px 0}.file .link{margin-right:13px}.work{margin:24px 0 2px}.track{height:7px;background:#e7efeb;border-radius:8px;overflow:hidden;margin:12px 0}.track div{height:100%;background:#208263;transition:width .25s}.pair{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.primary,.secondary{height:47px;width:100%;font-size:15px}.primary{color:white;background:#12624e;box-shadow:0 3px 7px #1e50441a}.primary:hover:not(:disabled){background:#094b3a}.secondary{color:var(--green);border:1px solid #bcd6cc;font-size:14px}
+.buttons{display:flex;gap:12px;margin-top:21px}#start{margin:20px 0 0}#start svg{width:18px;height:18px}
+.control{margin:17px 0}.control>label,.control>.pair{font-weight:550;font-size:13px;margin-bottom:7px;display:flex;align-items:center}.ctrl,select,textarea{width:100%;background:white;border:1px solid #cedad3;border-radius:9px;padding:10px 12px;outline:0}
+select{height:44px}.ctrl{display:flex;align-items:center;gap:8px;height:44px}.ctrl input{background:transparent;flex:1;min-width:0;padding:0;border:none;outline:none}textarea{resize:vertical}select:focus,.ctrl:focus-within,textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px #12624e13}
+input::placeholder,textarea::placeholder{color:#91a098;font-size:13px}.check{display:flex;gap:7px;align-items:center;font-size:13px;color:#4b6057;margin:10px 0;cursor:pointer}
+input[type=checkbox]{margin:0;accent-color:var(--green);width:15px;height:15px}.mini{font-size:12px;color:var(--muted)}
+details{margin:18px 0 0;padding:15px 0 0;border-top:1px solid #e7ece8}summary{display:flex;justify-content:space-between;align-items:center;list-style:none;font-weight:540;font-size:13px}summary:after{content:'＋';font-size:17px;color:var(--muted)}details[open] summary:after{content:'−'}
+.privacy{display:flex;align-items:flex-start;gap:10px;margin:20px 4px;color:var(--muted);font-size:12px;line-height:1.9}.privacy svg{flex:none;width:17px;height:17px;margin-top:2px}
+[hidden]{display:none!important}#alert,#warnings{padding:12px 15px;margin-top:15px;background:#fff5e7;color:#874719;border-radius:8px;font-size:13px;overflow-wrap:anywhere}#warnings{max-height:128px;overflow:auto}#alert{background:#fff0ed;color:#923920}.footer{display:flex;justify-content:space-between;gap:16px;color:#7d8d84;font-size:12px;margin:27px 0 30px}.footer button{color:inherit}
+@media(max-width:790px){nav,main{padding:0 18px}nav{height:64px}.eng{display:none}.heading{margin:26px 0 19px}h1{font-size:26px}.grid{display:block}.panel{padding:20px}.drop{min-height:260px}.privacy{margin:14px 2px}.file{padding:12px}.buttons{flex-wrap:wrap}.footer{flex-wrap:wrap}.quit{margin:0;padding-left:12px}}
+</style></head>
+<body>
+<header><nav><div class="logo"><svg width="30" height="30" viewBox="0 0 40 40" fill="none"><path d="M4 7L18 11V34L4 30Z" fill="#c2ead4"/><path d="M22 11L36 7V30L22 34Z" fill="white"/><path d="M8 13l6 2m-6 4 6 2m12-6 6-2m-6 8 6-2" stroke="#14644f" stroke-width="2"/></svg></div><span class="brand">纸译 <span class="eng">PaperZh</span></span><div class="spacer"></div><span class="status"><i class="dot"></i><span id="connection">本地运行中</span></span><button id="quit" class="quit">退出程序</button></nav></header>
+<main><section class="heading"><h1>论文翻译</h1><p>把英文论文译成简体中文，尽量保留原文的分栏、图表与公式。</p></section>
+<div class="grid">
+<div><section class="panel">
+<h2><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8M8 16h6"/></svg>论文文件<span class="spacer"></span><span class="hint">PDF · 最大 100 MB</span></h2>
+<input type="file" accept="application/pdf,.pdf" id="picker" hidden>
+<button id="drop" class="drop">
+<svg width="172" height="112" viewBox="0 0 172 112" aria-hidden="true">
+<ellipse cx="86" cy="93" rx="67" ry="7" fill="#e0ede6"/>
+<g transform="rotate(-10 65 54)"><rect x="35" y="17" width="61" height="75" rx="6" fill="#ffffff" stroke="#adc8b9" stroke-width="1.4"/><path d="M48 63H80M48 70H76M48 77H70" stroke="#c2d5ca" stroke-width="3" stroke-linecap="round"/><text x="47" y="52" font-family="Georgia" font-weight="bold" font-size="25" fill="#568373">Aa</text></g>
+<g transform="rotate(9 108 57)"><rect x="82" y="20" width="58" height="75" rx="6" fill="#1c765c"/><path d="M95 68H125M95 75H119M95 82H108" stroke="#7ab99f" stroke-width="2.5" stroke-linecap="round"/><text x="94" y="58" font-family="SimSun,serif" font-weight="bold" font-size="28" fill="white">译</text></g>
+<path d="M144 7l2.7 7.3L154 17l-7.3 2.7L144 27l-2.7-7.3L134 17l7.3-2.7Z" fill="#d59a4e"/><path d="M22 43v10m-5-5h10" stroke="#79a797" stroke-width="2" stroke-linecap="round"/></svg>
+<strong>将论文拖到这里</strong><span class="note">支持可选中文字的 PDF，最多 300 页</span><span class="pick"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M10 13V2m-5 5 5-5 5 5M3 12v5h14v-5"/></svg>选择 PDF 文件</span></button>
+<div class="file" id="file" hidden><img id="preview" alt="论文首页" hidden><div class="meta"><strong id="fname"></strong><p class="note" id="stats"></p><button class="link" id="change">更换文件</button><button class="link" id="reset">移除</button></div></div>
+<div class="work" id="work" aria-live="polite" hidden><div class="pair"><b id="stage"></b><span id="percent"></span></div><div class="track"><div id="bar"></div></div><div class="pair"><span class="note" id="detail"></span><button class="link" id="cancel">取消</button></div></div>
+<div id="alert" role="alert" hidden></div><div id="warnings" hidden></div>
+<div id="done" hidden><div class="buttons"><button class="primary" id="pdf">下载中文 PDF</button><button class="secondary" id="compare">下载双语对照稿</button></div><p class="note" style="margin-top:10px">对照稿为可离线打开的 HTML 文件，按页列出识别片段及译文。</p></div>
+<div class="flow" id="flow"><span><b>英文论文</b></span><span class="arr">→</span><span>DeepSeek 翻译</span><span class="arr">→</span><b>中文 PDF</b></div>
+</section>
+<div class="privacy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M12 2L3 5v6q0 7 9 11 9-4 9-11V5zM8 12l3 3 5-6"/></svg><span>文件在本机解析和排版。开始翻译后，所选页面提取的文字和术语表会发送到 DeepSeek，按 API 用量计费。原始 PDF 和图片不会上传到翻译服务。</span></div>
+</div>
+<section class="panel"><h2><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M3 7h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="7" r="2.6"/><circle cx="14" cy="17" r="2.6"/></svg>翻译设置</h2>
+<div class="control"><div class="pair"><label for="key">DeepSeek API Key</label><a target="_blank" rel="noopener noreferrer" href="https://platform.deepseek.com/api_keys">获取密钥 ↗</a></div>
+<div class="ctrl"><input type="password" id="key" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="请输入 sk- 开头的密钥"><button class="mini" id="reveal">显示</button></div>
+<div class="pair"><label class="check" id="saveLabel"><input type="checkbox" id="remember">在本机加密记住密钥</label><button class="link" id="forget" hidden>删除密钥</button></div></div>
+<div class="control"><label for="model">翻译模型</label><select id="model"><option value="deepseek-flash">DeepSeek Flash · 快速经济</option><option value="deepseek-v4-pro">DeepSeek V4 Pro · 精细翻译</option></select></div>
+<div class="control"><div class="pair"><label for="pages">翻译页码</label><span class="hint">其余页保留原文</span></div><div class="ctrl"><input id="pages" maxlength="300" placeholder="全部页面，或输入 1-5, 8"></div></div>
+<details id="more"><summary>术语表与高级设置</summary>
+<div class="control"><label for="terms">指定术语译法 · 每行一组</label><textarea id="terms" rows="3" maxlength="2000" placeholder="cloud removal = 去云&#10;semantic decoupling = 语义解耦"></textarea></div>
+<label class="check" id="cacheLabel"><input type="checkbox" id="cache" checked>加密缓存已译段落，支持断点续译</label>
+<label class="check"><input type="checkbox" id="auto">选择文件后自动翻译并下载</label>
+<p class="note">自动翻译会立即调用付费接口，仅本次打开期间生效。译文缓存保存在本机，可随时清除。</p>
+</details>
+<button id="start" class="primary"><span id="goLabel">开始翻译</span><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+</section></div>
+<div class="footer"><span>纸译 1.0　·　扫描件请先进行 OCR，图片内文字保留原样。</span><button id="clear">清除翻译缓存</button></div></main>
+<script nonce="__TOKEN__">
+'use strict';
+const $=id=>document.getElementById(id), show=(id,b)=>$(id).hidden=!b, put=(id,t)=>$(id).textContent=t;
+const token='__TOKEN__';
+let timer,openThenStart=false,state={},filename='',autoStart=false,autoGet=false,closed=false,changing=false,previewFor='',seq=0;
+const active=s=>['reading','translating','rendering'].includes(s.phase);
+function alertBox(t){put('alert',t||'');show('alert',!!t)}
+async function api(op,data,blob=false){
+ const headers={'X-PaperZh':token},options={headers,cache:'no-store'};
+ if(data!==undefined){options.method='POST';options.body=data instanceof File?data:JSON.stringify(data)}
+ const r=await fetch('/api/'+op,options);
+ if(!r.ok){const e=await r.json().catch(()=>({}));throw Error(e.error||'本地服务已关闭，请重新打开纸译。')}
+ return blob?r.blob():r.json()
+}
+function fail(e){alertBox(e.message==='Failed to fetch'?'无法连接本地服务，请重新打开纸译。':e.message)}
+async function download(op){
+ const content=await api(op,undefined,true),url=URL.createObjectURL(content),a=document.createElement('a');
+ a.href=url;a.download=(filename||'论文').replace(/\.pdf$/i,'').slice(0,115)+(op==='pdf'?'_中文译本.pdf':'_双语对照.html');
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)
+}
+function draw(s){
+ state=s;const busy=active(s),ok=s.phase==='done',present=s.ready||s.phase==='reading';
+ show('drop',!present);show('file',present);show('flow',!present);show('done',ok);
+ show('work',busy||ok||s.phase==='cancelled');show('cancel',busy);
+ for(const id of ['change','reset','clear','forget','pages','model','terms','remember','key','cache','quit','auto'])$(id).disabled=busy;
+ $('start').disabled=busy;put('goLabel',busy?'处理中…':ok?'重新翻译':s.ready?'开始翻译':'选择文件并翻译');
+ $('key').placeholder=s.saved?'已加密保存 · 留空使用':s.env?'使用环境变量中的密钥':'请输入 DeepSeek API Key';
+ show('saveLabel',s.vault);show('cacheLabel',s.vault);if(!s.vault)$('cache').checked=false;
+ show('forget',s.saved);
+ put('fname',filename||s.title||'正在加载…');
+ put('stats',s.ready?s.pages+' 页　·　'+s.segments+' 个片段　·　约 '+s.counts.reduce((a,b)=>a+b,0).toLocaleString()+' 字符':'正在检查文本层与页面结构');
+ if(s.ready&&previewFor!==s.document){
+  previewFor=s.document;
+  api('preview',undefined,true).then(b=>{if(previewFor!==s.document)return;URL.revokeObjectURL($('preview').src);$('preview').src=URL.createObjectURL(b);show('preview',true)}).catch(fail)
+ }
+ if(!s.ready){show('preview',false);previewFor=''}
+ put('stage',s.message);put('percent',s.percent+'%');$('bar').style.width=s.percent+'%';
+ put('detail',s.phase==='reading'?'本地解析，不调用 API':s.total?(ok?'已排版 '+s.placed+' 个片段':'已完成 '+s.done+' / '+s.total)+'　·　缓存命中 '+s.cached+'　·　'+s.tokens.toLocaleString()+' tokens':'正在准备');
+ if(s.phase==='error')alertBox(s.message);
+ const warnings=s.warnings||[];show('warnings',warnings.length>0);put('warnings',warnings.join(' '));
+ if(s.phase==='error'||s.phase==='cancelled'){autoStart=false;autoGet=false}
+ if(autoStart&&s.phase==='ready'){autoStart=false;setTimeout(start,0)}
+ if(ok&&autoGet){autoGet=false;download('pdf').catch(fail)}
+}
+async function action(op,data={}){
+ if(changing)return;
+ changing=true;seq++;alertBox('');
+ try{draw(await api(op,data));return true}catch(e){fail(e);return false}finally{changing=false;clearTimeout(timer);if(!closed)timer=setTimeout(poll,450)}
+}
+async function upload(file){
+ if(!file||active(state)||changing)return;
+ if(!file.name.toLowerCase().endsWith('.pdf')||file.size>104857600||!file.size){alertBox('请选择不超过 100 MB 的有效 PDF。');return}
+ if(state.phase==='done'&&$('auto').checked&&$('pages').value.trim()&&!confirm('仍按页码 '+$('pages').value+' 自动翻译新文件吗？'))return;const prev=filename;filename=file.name;autoStart=openThenStart||$('auto').checked;openThenStart=false;autoGet=false;
+ if(!await action('upload',file)){autoStart=false;filename=prev}
+}
+async function start(){
+ if(!state.ready){openThenStart=true;$('picker').click();return}
+ if(!$('key').value.trim()&&!state.saved&&!state.env){alertBox('请先填写 DeepSeek API Key。');$('key').focus();return}
+ autoGet=true;
+ const ok=await action('start',{document:state.document,key:$('key').value,model:$('model').value,pages:$('pages').value,terms:$('terms').value,remember:$('remember').checked,cache:$('cache').checked});
+ if(ok&&$('remember').checked)$('key').value='';
+ if(!ok)autoGet=false;
+}
+async function poll(){
+ if(closed)return;
+ const id=seq;
+ if(!changing)try{const s=await api('status');if(id===seq&&!changing){draw(s);put('connection','本地运行中')}}catch(e){put('connection','连接中断');fail(e)}
+ if(!closed&&id===seq)timer=setTimeout(poll,active(state)?650:5000)
+}
+$('picker').onchange=e=>{upload(e.target.files[0]);e.target.value=''};
+$('drop').onclick=$('change').onclick=()=>{openThenStart=false;$('picker').click()};$('picker').oncancel=()=>openThenStart=false;
+for(const e of ['dragenter','dragover'])document.addEventListener(e,ev=>{ev.preventDefault();$('drop').classList.add('over')});
+document.addEventListener('dragleave',()=>$('drop').classList.remove('over'));
+document.addEventListener('drop',e=>{e.preventDefault();$('drop').classList.remove('over');upload(e.dataTransfer.files[0])});
+$('start').onclick=start;
+$('cancel').onclick=async()=>{await action('cancel');put('detail','将在当前请求结束后取消')};
+$('reset').onclick=async()=>{if(await action('reset'))filename=''};
+$('reveal').onclick=()=>{const k=$('key');k.type=k.type==='text'?'password':'text';put('reveal',k.type==='text'?'隐藏':'显示')};
+$('forget').onclick=async()=>{if(confirm('删除此 Windows 用户保存的密钥？')&&await action('forget')){$('key').value='';$('remember').checked=false}};
+$('clear').onclick=async()=>{if(confirm('清除本机全部论文的翻译缓存？已下载的文件不受影响。')&&await action('clear'))put('clear','缓存已清除')};
+$('quit').onclick=async()=>{if(await action('quit')){closed=true;$('key').value='';document.querySelector('main').replaceChildren();put('connection','程序已退出，可以关闭此页');$('quit').hidden=true}};
+for(const op of ['pdf','compare'])$(op).onclick=()=>download(op).catch(fail);
+poll();
+</script></body></html>
